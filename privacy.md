@@ -22,4 +22,4 @@ PennyDrop is built so your spending stays yours.
 
 **Changes.** If this policy changes, the new version will be posted here with a new date.
 
-**Contact.** penndrop.support@gmail.com
+**Contact.** pennydrop.support@gmail.com
